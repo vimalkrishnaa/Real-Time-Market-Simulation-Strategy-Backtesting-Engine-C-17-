@@ -1,0 +1,21 @@
+﻿# Build artifacts
+obj/
+*.o
+*.exe
+market_backtester
+market_backtester.exe
+
+# Results (optional - uncomment if you don't want to track results)
+# results/
+
+# IDE files
+.vs/
+.vscode/
+*.suo
+*.user
+*.sdf
+*.opensdf
+
+# OS files
+.DS_Store
+Thumbs.db
